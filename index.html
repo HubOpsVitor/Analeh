@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Aneleh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Aviso para girar o celular (aparece apenas se o celular estiver em pé) -->
+  <div id="rotate-warning">
+    <div class="rotate-icon">📱↻</div>
+    <p>GIRE O DISPOSITIVO PARA A HORIZONTAL</p>
+  </div>
+
+  <div id="game-container">
+
+    <!-- Tela do Menu -->
+    <div id="screen-menu" class="screen active">
+      <button id="btn-jogar">JOGAR</button>
+
+      <!-- Seletor Com Gore / Sem Gore -->
+      <div id="gore-selector">
+        <label class="toggle-label">
+          <input type="checkbox" id="checkbox-sem-gore">
+          <span class="toggle-custom"></span>
+          <span id="gore-status-text">MODO: COM GORE</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Tela de Tutorial -->
+    <div id="screen-tutorial" class="screen">
+      <h2>MECÂNICAS DO JOGO</h2>
+      <p>Siga o ritmo com calma. Respire.</p>
+      <p>Pressione <strong>ESPAÇO</strong> ou <strong>TOQUE NA TELA</strong> no tempo exato das batidas.</p>
+      <p>Você tem apenas 4 chances antes do colapso total.</p>
+      <button id="btn-iniciar">ENTENDER</button>
+    </div>
+
+    <!-- Tela de Gameplay -->
+    <div id="screen-gameplay" class="screen">
+      <div id="combo-hud">COMBO: <span id="combo-count">0</span></div>
+
+      <div id="hit-zone"></div>
+
+      <img id="coracao" src="assets/images/coracao.gif" alt="Coração">
+      <canvas id="ecg-canvas"></canvas>
+
+      <div id="frases-container"></div>
+    </div>
+
+    <!-- Vídeos de Game Over -->
+    <video id="gameover-1" class="gameover-video" src="assets/video/gameover1.mp4" playsinline preload="auto"></video>
+    <video id="gameover-2" class="gameover-video" src="assets/video/gameover2.mp4" playsinline preload="auto"></video>
+    <video id="gameover-3" class="gameover-video" src="assets/video/gameover3.mp4" playsinline preload="auto"></video>
+    <video id="gameover-4" class="gameover-video" src="assets/video/gameover4.mp4" playsinline preload="auto"></video>
+
+    <!-- Cutscene Final -->
+    <video id="video-cutscene" class="gameover-video" src="assets/video/cutscene.mp4" playsinline preload="auto"></video>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

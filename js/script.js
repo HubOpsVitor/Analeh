@@ -1,5 +1,5 @@
 // --- ELEMENTOS DE ÁUDIO ---
-const musicaMenu = new Audio('assets/audio/musica_menu.mp3');
+const musicaMenu = new Audio('assets/audio/musica_menu.mpeg');
 const audioIngame1 = new Audio('assets/audio/ingame-audio1.mp3');
 const audioIngame2 = new Audio('assets/audio/ingame-audio2.mp3');
 const somBatimento = new Audio('assets/audio/batimento.mp3');
